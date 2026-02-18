@@ -34,6 +34,8 @@ Closed/Proprietary platforms:
 ## Contributing
 Each Violet Moon project is run by a different set of team members and may have different contribution guidelines. Please see the individual repositories' CONTRIBUTING.md for more information.
 
+As a general guideline, Pull Requests authored by Large Language Models (LLMs) are not accepted.
+
 ## Signing
 In the near future, releases of our mods will start to be accompanied by `.asc` PGP
 signature files. These signatures will be created by a key with fingerprint
