@@ -21,11 +21,11 @@ following with minisign 2.0+:
 1. Download the JAR file and its signature file into the same folder. The signature file
    should be named the same as the main file, with `.minisig2` appended. For example,
    `foo.jar` and `foo.jar.minisig2`.
-2. Run `minisign -Vm <file> -P U0zws+hzTm90xUZ8AWAeNwXg7FbS203nOzHYNo72jsT4ixEEqLGeSBiO`
+2. Run `minisign -Vm <file> -P U0w7gXVtwcZ6fUIn/ILNuiUkva87JuT7KNOKJBk0c93cohChErTYXYDQ`
 3. You should see: "Signature and comment signature verified"
 
 How do you know that the public key
-`U0zws+hzTm90xUZ8AWAeNwXg7FbS203nOzHYNo72jsT4ixEEqLGeSBiO` is really Violet Moon's? This
+`U0w7gXVtwcZ6fUIn/ILNuiUkva87JuT7KNOKJBk0c93cohChErTYXYDQ` is really Violet Moon's? This
 document, uploaded to Violet Moon's GitHub organization, proves that last gap.
 
 ### Ed25519 Key (Old)
